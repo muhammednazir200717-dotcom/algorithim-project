@@ -1,0 +1,30 @@
+    c : character
+    length, words, vowels : integer
+
+BEGIN
+    length ← 0
+    words ← 1
+    vowels ← 0
+
+    READ c
+
+    WHILE c ≠ '.' DO
+        length ← length + 1
+
+        IF c = ' ' THEN
+            words ← words + 1
+        ENDIF
+
+        IF c IN ('a','e','i','o','u','A','E','I','O','U') THEN
+            vowels ← vowels + 1
+        ENDIF
+
+        READ c
+    ENDWHILE
+
+    length ← length + 1   // count the final point
+
+    WRITE "Length =", length
+    WRITE "Words =", words
+    WRITE "Vowels =", vowels
+END
